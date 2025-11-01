@@ -1,0 +1,20 @@
+{
+  "name": "Bos Collection NFT",
+  "symbol": "BOS",
+  "description": "A sample NFT from the Bos Collection on Solana Devnet.",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi1K7NhUM8upoGqeFzU-KOV173jv1BLf0OFiiB2G6gxT_NJIkCfuNwADW0f2dVlpzsvK4AZ2aSNS4Ag35mQXsqrlQsJ6tHOTIrKZkR-n3UAw&s=10",
+  "external_url": "https://github.com/AD135790/nft-assets",
+  "attributes": [
+    { "trait_type": "Theme", "value": "Community" },
+    { "trait_type": "Version", "value": "Devnet" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi1K7NhUM8upoGqeFzU-KOV173jv1BLf0OFiiB2G6gxT_NJIkCfuNwADW0f2dVlpzsvK4AZ2aSNS4Ag35mQXsqrlQsJ6tHOTIrKZkR-n3UAw&s=10",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  }
+}
